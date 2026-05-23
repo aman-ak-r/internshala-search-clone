@@ -1,0 +1,133 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.navbar {
+  max-width: 1216px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brandGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menuToggle {
+  display: none;
+  color: #333;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 1px;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.logoPrimary {
+  color: #333;
+}
+
+.logoSecondary {
+  color: #00a5ec;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #555;
+}
+
+.active {
+  color: #008bdc;
+  font-weight: 600;
+}
+
+.chevron {
+  color: #8a8a8a;
+}
+
+.offerBadge {
+  background: #f97316;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 4px;
+}
+
+.divider {
+  width: 1px;
+  height: 22px;
+  background: #e2e2e2;
+}
+
+.authGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.loginBtn {
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #008bdc;
+}
+
+@media (max-width: 900px) {
+  .menuToggle {
+    display: inline-flex;
+  }
+
+  .navLinks {
+    position: fixed;
+    inset: 72px auto 0 0;
+    width: 280px;
+    background: #fff;
+    border-right: 1px solid #ececec;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    padding: 24px 18px;
+    flex-direction: column;
+    align-items: flex-start;
+    transform: translateX(-105%);
+    transition: transform 0.25s ease;
+  }
+
+  .navLinksActive {
+    transform: translateX(0);
+  }
+
+  .authGroup {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .loginBtn {
+    width: 100%;
+  }
+}
