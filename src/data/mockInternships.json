@@ -1,0 +1,360 @@
+[
+  {
+    "id": "intern_01",
+    "company_name": "Google",
+    "company_logo": "https://img.icons8.com/color/120/google-logo.png",
+    "profile_name": "Software Engineering Intern",
+    "locations": ["Bangalore", "Work from Home"],
+    "duration": 6,
+    "stipend": {
+      "type": "fixed",
+      "amount": 45000
+    },
+    "actively_hiring": true,
+    "posted_date": "Just now",
+    "application_deadline": "30 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/software-engineering-internship-in-multiple-locations-at-google171661"
+  },
+  {
+    "id": "intern_02",
+    "company_name": "Swiggy",
+    "company_logo": "https://img.icons8.com/color/120/swiggy.png",
+    "profile_name": "Frontend Web Development Intern",
+    "locations": ["Bangalore"],
+    "duration": 3,
+    "stipend": {
+      "type": "range",
+      "min": 20000,
+      "max": 25000
+    },
+    "actively_hiring": true,
+    "posted_date": "1 day ago",
+    "application_deadline": "12 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/frontend-development-internship-at-swiggy"
+  },
+  {
+    "id": "intern_03",
+    "company_name": "Acme UX Corp",
+    "company_logo": "",
+    "profile_name": "UI/UX Designer",
+    "locations": ["Work from Home"],
+    "duration": 4,
+    "stipend": {
+      "type": "fixed",
+      "amount": 15000
+    },
+    "actively_hiring": false,
+    "posted_date": "2 days ago",
+    "application_deadline": "08 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/ui-ux-design-internship-at-acme"
+  },
+  {
+    "id": "intern_04",
+    "company_name": "Zomato",
+    "company_logo": "https://img.icons8.com/color/120/zomato.png",
+    "profile_name": "Product Management Intern",
+    "locations": ["Gurgaon", "Delhi"],
+    "duration": 6,
+    "stipend": {
+      "type": "range",
+      "min": 30000,
+      "max": 35000
+    },
+    "actively_hiring": true,
+    "posted_date": "Just now",
+    "application_deadline": "25 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/product-management-internship-at-zomato"
+  },
+  {
+    "id": "intern_05",
+    "company_name": "Lenskart",
+    "company_logo": "",
+    "profile_name": "Graphic Design Intern",
+    "locations": ["Delhi", "Noida"],
+    "duration": 2,
+    "stipend": {
+      "type": "fixed",
+      "amount": 8000
+    },
+    "actively_hiring": true,
+    "posted_date": "3 days ago",
+    "application_deadline": "15 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/graphic-design-internship-at-lenskart"
+  },
+  {
+    "id": "intern_06",
+    "company_name": "Fintech Labs",
+    "company_logo": "",
+    "profile_name": "Data Science Analyst",
+    "locations": ["Mumbai"],
+    "duration": 5,
+    "stipend": {
+      "type": "range",
+      "min": 15000,
+      "max": 20000
+    },
+    "actively_hiring": true,
+    "posted_date": "1 day ago",
+    "application_deadline": "18 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/data-science-internship-at-fintech-labs"
+  },
+  {
+    "id": "intern_07",
+    "company_name": "EduTech Solutions",
+    "company_logo": "",
+    "profile_name": "Content Writing & SEO Intern",
+    "locations": ["Work from Home"],
+    "duration": 3,
+    "stipend": {
+      "type": "fixed",
+      "amount": 5000
+    },
+    "actively_hiring": false,
+    "posted_date": "4 days ago",
+    "application_deadline": "05 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/content-writing-internship-at-edutech"
+  },
+  {
+    "id": "intern_08",
+    "company_name": "Razorpay",
+    "company_logo": "https://img.icons8.com/color/120/razorpay.png",
+    "profile_name": "Backend Development (Node.js) Intern",
+    "locations": ["Pune", "Bangalore"],
+    "duration": 6,
+    "stipend": {
+      "type": "fixed",
+      "amount": 35000
+    },
+    "actively_hiring": true,
+    "posted_date": "2 days ago",
+    "application_deadline": "20 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/backend-node-development-internship-at-razorpay"
+  },
+  {
+    "id": "intern_09",
+    "company_name": "GreenTech NGOs",
+    "company_logo": "",
+    "profile_name": "Social Media Marketing Intern",
+    "locations": ["Work from Home"],
+    "duration": 1,
+    "stipend": {
+      "type": "unpaid"
+    },
+    "actively_hiring": false,
+    "posted_date": "5 days ago",
+    "application_deadline": "10 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/social-media-marketing-internship-at-greentech"
+  },
+  {
+    "id": "intern_10",
+    "company_name": "Cred",
+    "company_logo": "",
+    "profile_name": "Mobile App Developer (Flutter)",
+    "locations": ["Bangalore"],
+    "duration": 6,
+    "stipend": {
+      "type": "fixed",
+      "amount": 40000
+    },
+    "actively_hiring": true,
+    "posted_date": "Just now",
+    "application_deadline": "28 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/flutter-mobile-developer-internship-at-cred"
+  },
+  {
+    "id": "intern_11",
+    "company_name": "WebFlow Builders",
+    "company_logo": "",
+    "profile_name": "WordPress Developer Intern",
+    "locations": ["Pune"],
+    "duration": 3,
+    "stipend": {
+      "type": "range",
+      "min": 10000,
+      "max": 15000
+    },
+    "actively_hiring": true,
+    "posted_date": "2 days ago",
+    "application_deadline": "15 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/wordpress-webflow-development-internship-at-builders"
+  },
+  {
+    "id": "intern_12",
+    "company_name": "Brand Boosters",
+    "company_logo": "",
+    "profile_name": "Digital Marketing Strategist",
+    "locations": ["Mumbai", "Work from Home"],
+    "duration": 3,
+    "stipend": {
+      "type": "fixed",
+      "amount": 12000
+    },
+    "actively_hiring": false,
+    "posted_date": "6 days ago",
+    "application_deadline": "07 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/digital-marketing-internship-at-brand-boosters"
+  },
+  {
+    "id": "intern_13",
+    "company_name": "Cognitive AI",
+    "company_logo": "",
+    "profile_name": "Python & Machine Learning Intern",
+    "locations": ["Hyderabad"],
+    "duration": 6,
+    "stipend": {
+      "type": "range",
+      "min": 25000,
+      "max": 30000
+    },
+    "actively_hiring": true,
+    "posted_date": "Just now",
+    "application_deadline": "24 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/python-ml-machine-learning-internship-at-cognitive"
+  },
+  {
+    "id": "intern_14",
+    "company_name": "TechStart India",
+    "company_logo": "",
+    "profile_name": "HR Operations & Recruiter",
+    "locations": ["Delhi"],
+    "duration": 4,
+    "stipend": {
+      "type": "fixed",
+      "amount": 10000
+    },
+    "actively_hiring": true,
+    "posted_date": "4 days ago",
+    "application_deadline": "14 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/human-resources-recruiter-internship-at-techstart"
+  },
+  {
+    "id": "intern_15",
+    "company_name": "Pixel Studio",
+    "company_logo": "",
+    "profile_name": "Video Editing & Animation",
+    "locations": ["Work from Home"],
+    "duration": 2,
+    "stipend": {
+      "type": "range",
+      "min": 7000,
+      "max": 12000
+    },
+    "actively_hiring": false,
+    "posted_date": "3 days ago",
+    "application_deadline": "11 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/video-editing-animation-internship-at-pixel"
+  },
+  {
+    "id": "intern_16",
+    "company_name": "CyberSec Solutions",
+    "company_logo": "",
+    "profile_name": "Cyber Security Trainee",
+    "locations": ["Bangalore"],
+    "duration": 5,
+    "stipend": {
+      "type": "fixed",
+      "amount": 18000
+    },
+    "actively_hiring": true,
+    "posted_date": "1 week ago",
+    "application_deadline": "02 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/cybersecurity-trainee-internship-at-cybersec"
+  },
+  {
+    "id": "intern_17",
+    "company_name": "Global News Network",
+    "company_logo": "",
+    "profile_name": "Journalism & Creative Writing",
+    "locations": ["Work from Home"],
+    "duration": 3,
+    "stipend": {
+      "type": "unpaid"
+    },
+    "actively_hiring": false,
+    "posted_date": "1 week ago",
+    "application_deadline": "01 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/journalism-creative-writing-internship-at-global-news"
+  },
+  {
+    "id": "intern_18",
+    "company_name": "Alpha Traders",
+    "company_logo": "",
+    "profile_name": "Equity Research & Finance Intern",
+    "locations": ["Mumbai"],
+    "duration": 3,
+    "stipend": {
+      "type": "fixed",
+      "amount": 20000
+    },
+    "actively_hiring": true,
+    "posted_date": "2 days ago",
+    "application_deadline": "16 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/equity-research-finance-internship-at-alpha-traders"
+  },
+  {
+    "id": "intern_19",
+    "company_name": "CloudWorks Technologies",
+    "company_logo": "",
+    "profile_name": "DevOps & Cloud Intern (AWS)",
+    "locations": ["Work from Home", "Pune"],
+    "duration": 6,
+    "stipend": {
+      "type": "range",
+      "min": 20000,
+      "max": 30000
+    },
+    "actively_hiring": true,
+    "posted_date": "5 days ago",
+    "application_deadline": "18 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/devops-cloud-aws-internship-at-cloudworks"
+  },
+  {
+    "id": "intern_20",
+    "company_name": "CuraHealth",
+    "company_logo": "",
+    "profile_name": "Customer Success & Operations",
+    "locations": ["Chennai"],
+    "duration": 3,
+    "stipend": {
+      "type": "fixed",
+      "amount": 12000
+    },
+    "actively_hiring": true,
+    "posted_date": "1 day ago",
+    "application_deadline": "22 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/customer-success-operations-internship-at-curahealth"
+  },
+  {
+    "id": "intern_21",
+    "company_name": "Design Studio 9",
+    "company_logo": "",
+    "profile_name": "Interior Design Intern",
+    "locations": ["Bangalore"],
+    "duration": 6,
+    "stipend": {
+      "type": "range",
+      "min": 15000,
+      "max": 18000
+    },
+    "actively_hiring": false,
+    "posted_date": "6 days ago",
+    "application_deadline": "10 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/interior-design-internship-at-studio9"
+  },
+  {
+    "id": "intern_22",
+    "company_name": "EcoStore India",
+    "company_logo": "",
+    "profile_name": "E-Commerce Management Intern",
+    "locations": ["Work from Home"],
+    "duration": 2,
+    "stipend": {
+      "type": "fixed",
+      "amount": 6000
+    },
+    "actively_hiring": true,
+    "posted_date": "2 days ago",
+    "application_deadline": "15 Jun' 26",
+    "detail_url": "https://internshala.com/internship/detail/ecommerce-management-internship-at-ecostore"
+  }
+]
